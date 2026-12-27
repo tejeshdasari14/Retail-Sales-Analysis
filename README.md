@@ -1,4 +1,5 @@
 # Retail Sales Analysis Dashboard
+![Retail Sales Dashboard](Retail_Dashboard.png)
 
 ## Project Overview
 This is an end-to-end Retail Sales Analysis project using Python, SQL, and Microsoft Excel.
